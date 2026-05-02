@@ -1,0 +1,366 @@
+61:304
+Jaber:40:40
+Riyadh:24.726245249614337:46.68275675486493
+Cairo:30.04519864233323:31.23786943477705
+Abu Dhabi:24.456497597246475:54.376047966221165
+Amman:31.953097236405213:35.92160846350562
+Baghdad:33.31444637556965:44.36759521192756
+Khartoum:15.596742232276688:32.53622395895102
+Doha:25.283296721491713:51.52574812575847
+Beirut:33.893343818556346:35.499820175295504
+Damascus:33.514032130598274:36.27774990810736
+Jerusalem:31.76944264703155:35.215188813553446
+Madrid:40.4108767866196:-3.7089587780957314
+Muscat:23.587772165934908:58.380589738919994
+Kuwait City:29.37628800072767:47.97680301960458
+Algiers:36.73232944181073:3.0949835546461517
+Al-Rabat:34.01160568165445:-6.854511940160767
+Al-Manama:26.223068970039908:50.58676135063405
+Mogadishu:2.0382693820888638:45.336882324266774
+Berlin:52.523936298557636:13.415168810010343
+Roma:41.89104354911258:12.476275175281607
+Canberra:-35.281924443828686:149.1304848557258
+Wellington:-41.28015559473215:174.7727185877135
+Tokyo:35.845660262566035:139.78736762644374
+Mexico City:19.44635178329824:-99.11063436592343
+Ottawa:45.41906546273187:-75.68340550829463
+Brasilia:-15.800125792506272:-47.892020132402735
+Buenos Aires:-34.6087320487714:-58.56272715611511
+Washington:38.918742158704035:-77.04589294199279
+Abuja:9.08775398978442:7.477698238442148
+Accra:5.5610571054396924:-0.20911905534726047
+Addis Ababa:9.021466137518413:38.75893880015794
+Nairobi:-1.2921475777669045:36.832843574961906
+Tripoli:32.887372330068935:13.189942562566669
+Nouakchott:18.074007245009184:-15.95527267362925
+Londan:51.50681570256931:-0.1386262863509172
+Paris:48.855888999685696:2.35493487245174
+Palestine:31.769158121457508:35.22068020617379
+Aden:12.789983858070144:45.011265646135314
+Tunisia:36.80863633343343:10.170843678015233
+Reykjavik:64.15185392463714:-21.944337288597183
+Cape Town:-33.912720933277804:18.421554028170462
+Antananarivo:-18.91793230211357:47.520719114942146
+Moscow:55.766069132089754:37.61625560345014
+Beijing:39.91070077262829:116.39634935092215
+Caracas:10.486361242840614:-66.90728506250844
+Quito:-0.21622988883966765:-78.52582278648293
+Santiago de Chile:-33.441700209295675:-70.66991098214284
+Bangkok:13.752783235224763:100.49848615083363
+Hanoi:21.039630080288358:105.82115339051398
+kuala lumpur:3.151660966046254:101.69255073551352
+Lisbon:38.72386914115611:-9.144186753299364
+La Paz:-16.47241283806461:-68.1325872263981
+Jakarta:-6.189433191493418:106.82083782486356
+Tehran:35.73896747244415:51.33238975215268
+New Delhi:28.627419514098143:77.18555006611673
+Colombo:6.926996917749008:79.85814074253764
+Stockholm:59.33101769611803:18.053631276202534
+Ulaanbaatar:47.926401216482915:106.89242388356138
+Astana:51.184813280576094:71.40734488599804
+Maynila:14.606124230042765:120.9775338704455
+Warszawa:52.23187367261603:21.00130230920979
+Riyadh:Addis Ababa:212:210
+Riyadh:Colombo:319:305
+Riyadh:Maynila:770:560
+Riyadh:Beijing:374:540
+Riyadh:New Delhi:97:240
+Riyadh:Londan:545:435
+Riyadh:Roma:125:375
+Riyadh:Beirut:306:155
+Riyadh:Amman:185:160
+Riyadh:Cairo:152:185
+Riyadh:Kuwait City:126:65
+Riyadh:Al-Manama:111:75
+Riyadh:Doha:203:80
+Riyadh:Abu Dhabi:240:95
+Riyadh:Muscat:186:130
+Riyadh:Warszawa:578:385
+Riyadh:Washington:1999:875
+Cairo:Londan:654:320
+Cairo:Paris:341:310
+Cairo:Berlin:438:260
+Cairo:Madrid:190:305
+Cairo:Roma:259:220
+Cairo:Tunisia:273:205
+Cairo:Accra:330:375
+Cairo:Abuja:810:320
+Cairo:Nairobi:426:290
+Cairo:Muscat:258:210
+Cairo:Abu Dhabi:268:190
+Jaber:Londan:120:340
+Cairo:Al-Manama:184:160
+Cairo:Kuwait City:144:145
+Cairo:Amman:159:85
+Cairo:Beirut:308:80
+Cairo:Tripoli:214:185
+Cairo:Addis Ababa:276:240
+Cairo:Doha:319:180
+Cairo:Baghdad:356:130
+Cairo:Warszawa:612:250
+Abu Dhabi:Washington:1084:895
+Abu Dhabi:kuala lumpur:888:415
+Abu Dhabi:Maynila:626:505
+Abu Dhabi:Tokyo:1282:565
+Abu Dhabi:Astana:109:280
+Abu Dhabi:Londan:998:485
+Abu Dhabi:Lisbon:629:520
+Abu Dhabi:Roma:136:425
+Abu Dhabi:Paris:678:470
+Abu Dhabi:New Delhi:119:205
+Abu Dhabi:Muscat:96:70
+Abu Dhabi:Amman:96:210
+Abu Dhabi:Kuwait City:103:110
+Abu Dhabi:Al-Manama:133:75
+Abu Dhabi:Doha:297:70
+Abu Dhabi:Colombo:345:270
+Abu Dhabi:Beirut:612:210
+Abu Dhabi:Bangkok:861:360
+Abu Dhabi:Madrid:623:490
+Abu Dhabi:Jakarta:1162:485
+Amman:Beirut:241:70
+Amman:Al-Manama:344:155
+Amman:Baghdad:234:95
+Amman:Kuwait City:305:120
+Amman:Londan:325:355
+Amman:Addis Ababa:364:225
+Amman:Doha:490:150
+Amman:Madrid:428:340
+Amman:Berlin:1130:290
+Amman:Paris:1025:325
+Baghdad:Tehran:78:90
+Baghdad:Muscat:127:155
+Baghdad:Doha:559:125
+Doha:Kuwait City:91:85
+Doha:Muscat:113:85
+Doha:New Delhi:140:215
+Doha:Al-Manama:152:50
+Doha:Nairobi:291:310
+Doha:Addis Ababa:276:255
+Doha:Tehran:224:130
+Doha:Colombo:310:275
+Doha:Beijing:456:480
+Doha:Beirut:439:190
+Doha:Roma:457:365
+Doha:Maynila:435:505
+Doha:Londan:534:450
+Doha:Warszawa:309:375
+Doha:Paris:554:430
+Doha:Stockholm:604:465
+Doha:Berlin:682:375
+Doha:Jakarta:573:500
+Doha:Madrid:651:460
+Doha:Lisbon:624:495
+Doha:Bangkok:702:380
+Doha:Abuja:915:470
+Doha:Algiers:671:435
+Doha:kuala lumpur:760:425
+Doha:Accra:830:530
+Doha:Tunisia:806:435
+Doha:Cape Town:849:585
+Doha:Tokyo:901:580
+Doha:Hanoi:939:380
+Doha:Washington:1103:900
+Beirut:Baghdad:155:90
+Beirut:Kuwait City:276:135
+Beirut:Addis Ababa:286:275
+Beirut:Londan:532:315
+Beirut:Paris:991:285
+Madrid:Lisbon:48:80
+Madrid:Roma:110:145
+Madrid:Warszawa:62:210
+Madrid:Al-Rabat:123:95
+Madrid:Paris:113:130
+Madrid:Londan:76:150
+Madrid:Berlin:156:185
+Madrid:Algiers:104:95
+Madrid:Stockholm:119:235
+Madrid:Caracas:318:565
+Madrid:Tunisia:565:135
+Madrid:Beijing:685:655
+Madrid:Buenos Aires:658:790
+Madrid:Mexico City:860:750
+Madrid:Santiago de Chile:658:825
+Muscat:New Delhi:137:190
+Muscat:Tehran:90:160
+Muscat:Kuwait City:160:145
+Muscat:Al-Manama:126:110
+Muscat:Amman:213:240
+Muscat:Bangkok:267:340
+Muscat:Roma:240:450
+Muscat:Addis Ababa:388:240
+Muscat:Jakarta:860:470
+Muscat:Maynila:911:495
+Muscat:kuala lumpur:951:405
+Muscat:Londan:990:495
+Kuwait City:New Delhi:162:215
+Kuwait City:Tehran:150:90
+Kuwait City:Al-Manama:115:65
+Kuwait City:Colombo:245:320
+Kuwait City:Roma:284:340
+Kuwait City:Addis Ababa:316:265
+Kuwait City:Bangkok:733:405
+Kuwait City:Paris:741:385
+Kuwait City:Maynila:966:565
+Kuwait City:Londan:1201:455
+Algiers:Tunisia:93:70
+Algiers:Paris:213:155
+Algiers:Cairo:201:225
+Algiers:Roma:185:115
+Algiers:Amman:182:290
+Algiers:Londan:380:175
+Al-Rabat:Tunisia:167:150
+Al-Rabat:Roma:193:175
+Al-Rabat:Paris:193:175
+Al-Manama:New Delhi:120:230
+Al-Manama:Roma:370:370
+Al-Manama:Bangkok:434:390
+Al-Manama:Paris:566:445
+Al-Manama:Londan:564:445
+Al-Manama:Maynila:686:490
+Al-Manama:Addis Ababa:216:230
+Mogadishu:Nairobi:230:90
+Mogadishu:Addis Ababa:322:120
+Berlin:Roma:69:125
+Berlin:Londan:110:120
+Berlin:Paris:119:110
+Berlin:Lisbon:164:225
+Berlin:Tunisia:125:165
+Berlin:Stockholm:161:105
+Berlin:Warszawa:150:75
+Berlin:Reykjavik:342:230
+Berlin:Beijing:572:540
+Roma:Warszawa:99:150
+Roma:Stockholm:367:200
+Roma:Paris:198:135
+Roma:Lisbon:103:190
+Roma:Londan:235:170
+Roma:Tunisia:219:75
+Roma:New Delhi:635:455
+Roma:Beijing:732:625
+Roma:Buenos Aires:626:865
+Roma:Washington:1222:630
+Roma:Bangkok:907:655
+Roma:Tokyo:1005:735
+Tokyo:Beijing:423:260
+Tokyo:Ulaanbaatar:226:365
+Tokyo:Hanoi:582:370
+Tokyo:Maynila:449:325
+Tokyo:kuala lumpur:540:485
+Tokyo:New Delhi:641:610
+Tokyo:Bangkok:722:445
+Tokyo:Washington:2764:750
+Tokyo:Warszawa:970:875
+Tokyo:Jakarta:1020:480
+Tokyo:Londan:1367:865
+Tokyo:Paris:1367:870
+Tokyo:Mexico City:1662:730
+Mexico City:Washington:536:265
+Mexico City:Santiago de Chile:273:490
+Mexico City:Buenos Aires:393:555
+Mexico City:Paris:1141:635
+Mexico City:Londan:1276:610
+Ottawa:Washington:373:113
+Ottawa:Paris:655:420
+Brasilia:Lisbon:1221:545
+Buenos Aires:Santiago de Chile:213:145
+Buenos Aires:Paris:1922:775
+Washington:Reykjavik:177:350
+Washington:Londan:458:450
+Washington:New Delhi:559:845
+Washington:Paris:959:450
+Washington:Addis Ababa:926:795
+Washington:Accra:1823:580
+Abuja:Londan:1285:400
+Abuja:Accra:289:105
+Accra:Nairobi:591:340
+Accra:Lisbon:1370:370
+Accra:Londan:604:415
+Accra:Addis Ababa:856:340
+Addis Ababa:Nairobi:356:145
+Addis Ababa:Antananarivo:417:290
+Addis Ababa:Cape Town:851:390
+Addis Ababa:New Delhi:423:390
+Addis Ababa:Roma:435:390
+Addis Ababa:Beijing:711:625
+Addis Ababa:Bangkok:923:515
+Addis Ababa:Stockholm:1023:480
+Addis Ababa:Londan:1592:480
+Addis Ababa:Paris:760:480
+Nairobi:New Delhi:268:425
+Nairobi:Antananarivo:657:200
+Nairobi:Bangkok:858:570
+Nairobi:Londan:792:595
+Nairobi:Paris:1192:520
+Tripoli:Tunisia:88:70
+Nouakchott:Tunisia:301:270
+Nouakchott:Algiers:482:215
+Nouakchott:Paris:1430:305
+Londan:Warszawa:28:135
+Londan:Paris:68:85
+Londan:Lisbon:82:175
+Londan:Stockholm:76:145
+Londan:Reykjavik:119:190
+Londan:New Delhi:678:505
+Londan:Cape Town:1262:695
+Londan:Beijing:686:595
+Londan:Colombo:781:620
+Londan:Bangkok:936:685
+Londan:kuala lumpur:1144:770
+Londan:Hanoi:1272:680
+Paris:Warszawa:153:130
+Paris:Lisbon:53:165
+Paris:Tunisia:96:145
+Paris:Reykjavik:102:230
+Paris:Stockholm:120:160
+Paris:Riyadh:1462:370
+Paris:Colombo:671:615
+Paris:Ottawa:2862:480
+Paris:Beijing:858:600
+Paris:Bangkok:808:730
+Paris:New Delhi:910:485
+Paris:Hanoi:1108:680
+Paris:Maynila:1385:790
+Reykjavik:Warszawa:124:245
+Reykjavik:Stockholm:278:190
+Antananarivo:Paris:1547:700
+Beijing:Ulaanbaatar:180:140
+Beijing:Hanoi:235:240
+Beijing:kuala lumpur:351:400
+Beijing:Bangkok:333:315
+Beijing:Maynila:551:305
+Beijing:Warszawa:660:590
+Beijing:Jakarta:723:465
+Quito:Buenos Aires:330:355
+Quito:Madrid:947:620
+Santiago de Chile:Paris:1661:830
+Bangkok:Hanoi:144:110
+Bangkok:kuala lumpur:173:140
+Bangkok:New Delhi:181:290
+Bangkok:Jakarta:114:210
+Bangkok:Maynila:207:210
+Bangkok:Colombo:177:205
+Bangkok:Ulaanbaatar:291:370
+Bangkok:Stockholm:582:760
+Hanoi:kuala lumpur:129:200
+Hanoi:New Delhi:332:300
+Hanoi:Maynila:378:200
+Hanoi:Ulaanbaatar:280:290
+kuala lumpur:Jakarta:90:125
+kuala lumpur:New Delhi:144:335
+kuala lumpur:Colombo:160:210
+kuala lumpur:Maynila:215:225
+kuala lumpur:Nairobi:366:540
+Lisbon:Warszawa:112:245
+Lisbon:Brasilia:747:585
+Lisbon:Stockholm:478:265
+Lisbon:Washington:1099:520
+Jakarta:Hanoi:342:255
+Jakarta:Maynila:182:255
+Jakarta:Cairo:550:680
+New Delhi:Colombo:172:225
+Colombo:Tokyo:653:485
+Stockholm:Warszawa:223:100
+Warszawa:Astana:327:395
+Warszawa:New Delhi:951:450
+Warszawa:Bangkok:2834:615
